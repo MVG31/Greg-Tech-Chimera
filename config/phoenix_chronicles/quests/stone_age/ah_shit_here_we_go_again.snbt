@@ -1,0 +1,35 @@
+{
+  "background": "sun",
+  "chapter": "STONE_AGE",
+  "description": "Thank you for trying out our mod pack!",
+  "icon_item": "phoenix_chronicles:chronicle_book",
+  "id": "ah_shit_here_we_go_again",
+  "node_size": "HUGE",
+  "parent": "none",
+  "positionX": -75,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 8,
+      "item_id": "frenchdelight:baguette",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "STAR",
+  "shape_texture": "ad_astra:textures/gui/sprites/buttons/crafting_button_highlighted.png",
+  "tasks": [
+    {
+      "body": "",
+      "description": '{"translate":"phoenix_chronicles.task.task_info_f076e3dd6ce747a7a7c7e2693fb4e3b3"}',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_f076e3dd6ce747a7a7c7e2693fb4e3b3",
+      "type": "info"
+    }
+  ],
+  "title": '"Ah Shit, Here We Go Again"?',
+  "visibility": "NORMAL"
+}

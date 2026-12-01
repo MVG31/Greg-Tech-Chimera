@@ -1,0 +1,21 @@
+filename = 'vintageimprovements-1.21.1-0.0.0.8.jar'
+name = 'Create-Vintage-Improvements-Lite'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'vintageimprovements-1.21.1-0.0.0.8.jar'
+
+[download]
+hash = 'f86a42edac07196af0a746cec82340294c7310ad'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8848235
+project-id = 1576375
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

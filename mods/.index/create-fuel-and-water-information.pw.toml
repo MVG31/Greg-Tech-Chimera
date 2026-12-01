@@ -1,0 +1,25 @@
+filename = 'cfwinfo-1.9.1.jar'
+name = 'Create: Fuel & Water Information'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.9.1'
+
+[download]
+hash = 'dca18ba1ec12cc7f59534536d7d3618ba0953154'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8327947
+project-id = 1023209
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '466792'
+type = 'OPTIONAL'

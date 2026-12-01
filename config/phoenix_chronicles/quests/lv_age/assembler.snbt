@@ -1,0 +1,49 @@
+{
+  "chapter": "LV_AGE",
+  "description": "goated machine with the goated tier recipes",
+  "icon_item": "gtceu:lv_assembler",
+  "id": "assembler",
+  "node_size": "LARGE",
+  "parent": "power_generation_for_dummies",
+  "positionX": -88,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "lv_parts",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 6,
+      "item_id": "gtceu:basic_electronic_circuit",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Assembler §r"',
+      "item_id": "gtceu:lv_assembler",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_cce58c4b4a7b4bf5be7d4702aa338171",
+      "type": "item_check"
+    }
+  ],
+  "title": "assembler",
+  "visibility": "NORMAL"
+}

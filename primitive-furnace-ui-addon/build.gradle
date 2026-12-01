@@ -1,0 +1,36 @@
+plugins {
+  id 'java-library'
+  id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = mod_group_id
+version = mod_version
+
+base {
+  archivesName = mod_id
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_21
+  targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.release = 21
+  options.encoding = 'UTF-8'
+}
+
+dependencies {
+  compileOnly fileTree(dir: '../mods', include: ['gtceu-*.jar'])
+  compileOnly files('libs/modularui.jar')
+}
+
+neoForge {
+  version = neo_version
+
+  mods {
+    primitive_furnace_ui {
+      sourceSet sourceSets.main
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "a primitive structure/machine that turns wood and coal into charcoal or coke you can use hatches for automation too",
+  "icon_item": "gtceu:coke_oven",
+  "id": "coke_oven",
+  "node_size": "LARGE",
+  "parent": "first_ingot",
+  "positionX": 725,
+  "positionY": 112,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_ingot",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "copper_tools",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "where_is_my_vanilla_furnace",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "minecraft:coal",
+      "push_to_ae2": 0b,
+      "type": "item"
+    }
+  ],
+  "shape": "CIRCLE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 27,
+      "description": '"Collect Coke Oven Bricks"',
+      "item_id": "gtceu:coke_oven_bricks",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_49e4218cb42341a294aed0f683180150",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Coke Oven"',
+      "item_id": "gtceu:coke_oven",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_116a61bb8116465aa6d1768365c465da",
+      "type": "item_check"
+    }
+  ],
+  "title": "§r§8Coke oven",
+  "visibility": "NORMAL"
+}

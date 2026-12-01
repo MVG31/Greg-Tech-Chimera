@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gtceu:block/machine/gtc_electric_ore_process_blast_furnace"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "gtceu:block/machine/gtc_electric_ore_process_blast_furnace"
+    },
+    "facing=east": {
+      "y": 90,
+      "model": "gtceu:block/machine/gtc_electric_ore_process_blast_furnace"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "gtceu:block/machine/gtc_electric_ore_process_blast_furnace"
+    }
+  }
+}

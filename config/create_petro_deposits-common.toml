@@ -1,0 +1,16 @@
+["Petroleum Deposit Rarity"]
+	#Average rarity of Deposit spawning per chunks.
+	# Default: 500
+	# Range: 1 ~ 1000000
+	normal_field_rarity = 500
+	#
+	#Average rarity of Deposit spawning per chunks, only for deserts.
+	# Default: 300
+	# Range: 1 ~ 1000000
+	desert_field_rarity = 300
+
+["Petroleum Deposit Amount"]
+	#Amount of petroleum stored in deposits.
+	# Default: 1500000
+	# Range: > 1000
+	deposit_reserve_mb = 1500000

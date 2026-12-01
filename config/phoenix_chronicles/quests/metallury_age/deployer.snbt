@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "primitive assline for create and so much more",
+  "icon_item": "create:deployer",
+  "id": "deployer",
+  "node_size": "LARGE",
+  "parent": "rubber",
+  "positionX": 1548,
+  "positionY": -212,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "rubber",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Deployer"',
+      "item_id": "create:deployer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_670438e2b0794149a0d6534d251c95ac",
+      "type": "item_check"
+    }
+  ],
+  "title": "deployer",
+  "visibility": "NORMAL"
+}

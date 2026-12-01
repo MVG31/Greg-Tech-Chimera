@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gtceu:block/machine/advanced_greenhouse"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "gtceu:block/machine/advanced_greenhouse"
+    },
+    "facing=east": {
+      "y": 90,
+      "model": "gtceu:block/machine/advanced_greenhouse"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "gtceu:block/machine/advanced_greenhouse"
+    }
+  }
+}

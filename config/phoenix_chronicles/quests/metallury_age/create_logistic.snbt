@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "big inventory with autocraft in future but not forget you will need lot of cobalt, wrought iron, and copper if you gonna setup the fluid logistic too",
+  "icon_item": "create:package_frogport",
+  "id": "create_logistic",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1370,
+  "positionY": -312,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "casein_circuit_board",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I will check the create logistic page"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_3146d3d4278644e48adf9cdfed213ef2",
+      "type": "checkmark"
+    }
+  ],
+  "title": "create logistic",
+  "visibility": "NORMAL"
+}

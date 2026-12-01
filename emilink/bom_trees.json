@@ -1,0 +1,25 @@
+{
+  "pages": [
+    {
+      "page": 0,
+      "active": 2,
+      "trees": [
+        {
+          "recipe": "kubejs:kjs/gtceu_lv_combustion",
+          "batches": 1,
+          "craftingMode": false
+        },
+        {
+          "recipe": "kubejs:kjs/gtceu_mv_combustion",
+          "batches": 1,
+          "craftingMode": false
+        },
+        {
+          "recipe": "kubejs:kjs/gtceu_bloomery",
+          "batches": 1,
+          "craftingMode": false
+        }
+      ]
+    }
+  ]
+}

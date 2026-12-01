@@ -1,0 +1,28 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "collecting resin for rubber or casein plastic, yum",
+  "icon_item": "rubberworks:sapper",
+  "id": "sapper",
+  "parent": "none",
+  "positionX": 1188,
+  "positionY": -260,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Sapper"',
+      "item_id": "rubberworks:sapper",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_3214590e2e454208b63a13de38609e3d",
+      "type": "item_check"
+    }
+  ],
+  "title": "sapper",
+  "visibility": "NORMAL"
+}

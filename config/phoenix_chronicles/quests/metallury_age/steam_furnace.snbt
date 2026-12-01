@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "finally not a retired FURNACE, it's just a furnace works with steam and makes vanilla smelt recipes",
+  "icon_item": "gtceu:hp_steam_furnace",
+  "id": "steam_furnace",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1384,
+  "positionY": 8,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_machinery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Furnace"',
+      "item_id": "gtceu:hp_steam_furnace",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_91b2030b306548c1accbe93b25068ac3",
+      "type": "item_check"
+    }
+  ],
+  "title": "steam furnace",
+  "visibility": "NORMAL"
+}

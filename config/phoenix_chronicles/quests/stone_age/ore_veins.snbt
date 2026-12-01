@@ -1,0 +1,32 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "In GT:C; finding ore veins is a bit challenging, but the ones you do find richness is from 20k to 30k—in short, they’re rich but rare deposits.",
+  "icon_item": "gtceu:prospector.luv",
+  "id": "ore_veins",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -75,
+  "positionY": 150,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ah_shit_here_we_go_again",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "body": "a",
+      "description": '{"translate":"phoenix_chronicles.task.task_info_af0274d984964bfe92689ef1a89efa02"}',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_af0274d984964bfe92689ef1a89efa02",
+      "type": "info"
+    }
+  ],
+  "title": "Ore veins",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,66 @@
+{
+  "phoenix_chronicles:bronze": {
+    "icon": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 1.5,
+      "color": -1,
+      "bold": false
+    },
+    "title": {
+      "x": 0.5,
+      "y": 0.53,
+      "scale": 1.0,
+      "color": -8858,
+      "bold": true
+    },
+    "label": {
+      "x": 0.5,
+      "y": 0.47,
+      "scale": 0.8,
+      "color": -3355444,
+      "bold": false
+    },
+    "bgColor": -1307112192,
+    "accentColor": -22016,
+    "bgPadX": 63.0,
+    "bgPadY": 38.799995,
+    "bgAutoFit": false,
+    "bgX": 0.5,
+    "bgY": 0.5,
+    "icons": [],
+    "phantasiaMachineId": ""
+  },
+  "phoenix_chronicles:ah_shit_here_we_go_again": {
+    "icon": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 1.5,
+      "color": -1,
+      "bold": false
+    },
+    "title": {
+      "x": 0.5,
+      "y": 0.5263889,
+      "scale": 1.0,
+      "color": -8858,
+      "bold": true
+    },
+    "label": {
+      "x": 0.5,
+      "y": 0.47,
+      "scale": 0.8,
+      "color": -3355444,
+      "bold": false
+    },
+    "bgColor": -1307112192,
+    "accentColor": -22016,
+    "bgPadX": 98.0,
+    "bgPadY": 45.25,
+    "bgAutoFit": false,
+    "bgX": 0.5,
+    "bgY": 0.5125,
+    "icons": [],
+    "phantasiaMachineId": ""
+  }
+}

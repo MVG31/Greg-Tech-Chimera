@@ -1,0 +1,35 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "A stronger iron",
+  "id": "wrought_iron",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 375,
+  "positionY": -120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "bloomery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_aeeb21214ba24097bf0a37d21bc864db"}',
+      "item_id": "gtceu:wrought_iron_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_aeeb21214ba24097bf0a37d21bc864db",
+      "type": "item_check"
+    }
+  ],
+  "title": "Wrought Iron",
+  "visibility": "NORMAL"
+}

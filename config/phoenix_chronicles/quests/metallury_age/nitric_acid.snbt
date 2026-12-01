@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "hmm airy, its can used for printing the casein circuit board cheaper also other uses in future",
+  "icon_item": "gtceu:nitric_acid_bucket",
+  "id": "nitric_acid",
+  "node_size": "LARGE",
+  "parent": "mother_of_acids",
+  "positionX": 984,
+  "positionY": -400,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "mother_of_acids",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_02d955d2b95f41a3af9e9c17e6dfb530",
+      "type": "checkmark"
+    }
+  ],
+  "title": "§enitric acid",
+  "visibility": "NORMAL"
+}

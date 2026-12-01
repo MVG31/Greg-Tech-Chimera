@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "ah yes all of this for make steam again, you can check out the EMI for boiler types and low pressure does'nt exits in this pack",
+  "icon_item": "gtceu:hp_steam_solid_boiler",
+  "id": "steam_machinery",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1200,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steel_way",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_80f9e5c8ac8848e286913e14f97a6688",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Steam machinery",
+  "visibility": "NORMAL"
+}

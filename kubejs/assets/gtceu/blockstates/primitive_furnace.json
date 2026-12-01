@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gtceu:block/machine/primitive_furnace"
+    },
+    "facing=south": {
+      "model": "gtceu:block/machine/primitive_furnace",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "gtceu:block/machine/primitive_furnace",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "gtceu:block/machine/primitive_furnace",
+      "y": 90
+    }
+  }
+}

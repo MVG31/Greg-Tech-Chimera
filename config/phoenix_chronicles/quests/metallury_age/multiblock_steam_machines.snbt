@@ -1,0 +1,24 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "some steam machines have multi versions of it they are have 8 times parallel too and they make LV recipes!",
+  "icon_item": "gtceu:large_steam_mixer",
+  "id": "multiblock_steam_machines",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1464,
+  "positionY": 72,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I understand"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_f3acae6adf564be38a21f8b705bd1e0e",
+      "type": "checkmark"
+    }
+  ],
+  "title": "multiblock steam machines",
+  "visibility": "NORMAL"
+}

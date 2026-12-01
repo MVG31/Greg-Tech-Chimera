@@ -1,0 +1,47 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "An another firebrick..",
+  "icon_item": "tfmg:fireproof_brick",
+  "id": "fireproof_bricks",
+  "node_size": "LARGE",
+  "parent": "mixer_basin",
+  "positionX": 720,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "mixer_basin",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_19cfad8f29b54914995069ab1316d5b6"}',
+      "item_id": "tfmg:fireclay_ball",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_19cfad8f29b54914995069ab1316d5b6",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_8d93b062de6f410b84c7bd46e68d0bfa"}',
+      "item_id": "tfmg:fireproof_brick",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8d93b062de6f410b84c7bd46e68d0bfa",
+      "type": "item_check"
+    }
+  ],
+  "title": "way of steel, starts with another firebrick!",
+  "visibility": "NORMAL"
+}

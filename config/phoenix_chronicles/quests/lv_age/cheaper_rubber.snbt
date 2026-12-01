@@ -1,0 +1,47 @@
+{
+  "chapter": "LV_AGE",
+  "description": "you can make cheaper rubber",
+  "id": "cheaper_rubber",
+  "parent": "fluid_soldifier",
+  "positionX": 436,
+  "positionY": 348,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "fluid_soldifier",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "chemical_reactor",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 18,
+      "item_id": "gtceu:rubber_plate",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 9,
+      "description": '"Collect 9x Rubber Sheet"',
+      "item_id": "gtceu:rubber_plate",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_c3ff6ba9ceba403c9838d3c898890ef7",
+      "type": "item_check"
+    }
+  ],
+  "title": "cheaper rubber",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_AGE",
+  "description": "is this how they make mixin in gradle?",
+  "icon_item": "gtceu:lv_mixer",
+  "id": "mixer",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -32,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "lv_parts",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Mixer §r"',
+      "item_id": "gtceu:lv_mixer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_2fcb3ab452b2458d894acbf380bc3665",
+      "type": "item_check"
+    }
+  ],
+  "title": "Mixer",
+  "visibility": "NORMAL"
+}

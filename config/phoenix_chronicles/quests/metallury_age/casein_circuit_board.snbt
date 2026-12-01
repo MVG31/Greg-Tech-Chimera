@@ -1,0 +1,41 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "just empty canvas for work with or using as resistance part",
+  "icon_item": "kubejs:casein_circuit_board",
+  "id": "casein_circuit_board",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1256,
+  "positionY": -312,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "hydrochloric_acid",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "casein_plastic",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Casein Circuit Board"',
+      "item_id": "kubejs:casein_circuit_board",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8f65307608c54caeb87cf71e70436744",
+      "type": "item_check"
+    }
+  ],
+  "title": "casein circuit board",
+  "visibility": "NORMAL"
+}

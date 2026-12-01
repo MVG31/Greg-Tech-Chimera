@@ -1,0 +1,58 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "a heat-resitant bricks",
+  "icon_item": "gtceu:firebrick",
+  "id": "fire_bricks",
+  "node_size": "LARGE",
+  "parent": "bronze_2",
+  "positionX": 136,
+  "positionY": 96,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "bronze_2",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 5,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_28b11b110d31414893b0871baf6c3c62"}',
+      "item_id": "gtceu:fireclay_dust",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_28b11b110d31414893b0871baf6c3c62",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_aea9fa34ba5647a4bc0fd69d4de01a89"}',
+      "item_id": "gtceu:compressed_fireclay",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_aea9fa34ba5647a4bc0fd69d4de01a89",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_06c1b2da6684472880530018cafcfd40"}',
+      "item_id": "gtceu:firebrick",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_06c1b2da6684472880530018cafcfd40",
+      "type": "item_check"
+    }
+  ],
+  "title": "Firebricks",
+  "visibility": "NORMAL"
+}

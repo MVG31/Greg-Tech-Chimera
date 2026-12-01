@@ -1,0 +1,11 @@
+#Which letters come first when a block needs a character.
+#Allowed Values: LOWERCASE_FIRST, UPPERCASE_FIRST
+letterCase = "LOWERCASE_FIRST"
+#How air inside the selection is written.
+#Allowed Values: SPACE, AIR_PREDICATE, BLOCK
+air = "SPACE"
+#Write GTM hatches and buses as Predicates.abilities(PartAbility....) instead of the exact block.
+gtmPartsAsAbilities = true
+#Copy only the slice and where lines, or the whole .pattern(...) call.
+#Allowed Values: FRAGMENT, FULL_PATTERN
+outputStyle = "FRAGMENT"

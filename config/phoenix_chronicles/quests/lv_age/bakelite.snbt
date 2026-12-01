@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_AGE",
+  "description": "one of the humanity's first polymer plastic crated this one used generally mostly lot of places even today we using rarely",
+  "icon_item": "gtceu:bakelite_ingot",
+  "id": "bakelite",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -32,
+  "positionY": 696,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "distillery",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "do_you_remember_this_one",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Bakelite Ingot"',
+      "item_id": "gtceu:bakelite_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_39ca41314db0403e9e37d8cae8dc8ff1",
+      "type": "item_check"
+    }
+  ],
+  "title": "bakelite",
+  "visibility": "NORMAL"
+}

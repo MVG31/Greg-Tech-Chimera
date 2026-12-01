@@ -1,0 +1,36 @@
+{
+  "chapter": "LV_AGE",
+  "description": "SuperConductors are lossles and high Amp carrier wires does'nt needs cover!",
+  "icon_item": "gtceu:manganese_phosphide_single_wire",
+  "id": "superconductors",
+  "parent": "electric_blast_furnace_aka_ebf",
+  "positionX": 156,
+  "positionY": 340,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 16,
+      "item_id": "gtceu:manganese_phosphide_single_wire",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"Collect 16x 1x Manganese Phosphide Wire"',
+      "item_id": "gtceu:manganese_phosphide_single_wire",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_06a6f4fbe8314a63aa4b45555a6f423e",
+      "type": "item_check"
+    }
+  ],
+  "title": "superconductors",
+  "visibility": "NORMAL"
+}

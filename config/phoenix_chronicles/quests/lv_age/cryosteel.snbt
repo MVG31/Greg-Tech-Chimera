@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_AGE",
+  "description": "when my steel cries, even devil may cry",
+  "icon_item": "gtceu:cryosteel_ingot",
+  "id": "cryosteel",
+  "node_size": "LARGE",
+  "parent": "black_steel",
+  "positionX": -30,
+  "positionY": 496,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "black_steel",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "electric_blast_furnace_aka_ebf",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Cryosteel Ingot"',
+      "item_id": "gtceu:cryosteel_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_be6a3673a82743a5990cdf73c2e3f28d",
+      "type": "item_check"
+    }
+  ],
+  "title": "cryosteel",
+  "visibility": "NORMAL"
+}

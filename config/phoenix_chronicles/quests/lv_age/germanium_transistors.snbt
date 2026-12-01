@@ -1,0 +1,62 @@
+{
+  "background": "aurora",
+  "chapter": "LV_AGE",
+  "description": "germanium transistors will be your first LV circuit this cheap and its need for MV cirucit so you don't need basic LV circuits now pretty much you can rethink when you made the circuit assembler",
+  "icon_item": "kubejs:germanium_transistor",
+  "id": "germanium_transistors",
+  "node_size": "LARGE",
+  "parent": "germanium",
+  "positionX": 64,
+  "positionY": 696,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "germanium",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "bakelite",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "kubejs:germanium_diode",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "kubejs:germanium_transistor",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 3,
+      "item_id": "farmersdelight:noodle_soup",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "HEXAGON",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 2,
+      "description": '"Collect 2x Germanium Transistor"',
+      "item_id": "kubejs:germanium_transistor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_e3f2bc4df0b946f59d1f3cfa748d500e",
+      "type": "item_check"
+    }
+  ],
+  "title": "§agermanium transistors",
+  "visibility": "NORMAL"
+}

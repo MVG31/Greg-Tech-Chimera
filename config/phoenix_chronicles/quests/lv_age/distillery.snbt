@@ -1,0 +1,29 @@
+{
+  "chapter": "LV_AGE",
+  "description": "distillering liquids",
+  "icon_item": "gtceu:lv_distillery",
+  "id": "distillery",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -32,
+  "positionY": 608,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Distillery §r"',
+      "item_id": "gtceu:lv_distillery",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_694d0f87ced548798d77c17d76dcf525",
+      "type": "item_check"
+    }
+  ],
+  "title": "distillery",
+  "visibility": "NORMAL"
+}

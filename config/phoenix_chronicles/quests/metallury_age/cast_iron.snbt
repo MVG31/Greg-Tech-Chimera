@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "Humanity discovered this in the 8th century B.C.",
+  "icon_item": "tfmg:cast_iron_ingot",
+  "id": "cast_iron",
+  "node_size": "LARGE",
+  "parent": "mechanical_press_",
+  "positionX": 576,
+  "positionY": -200,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "mechanical_press_",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_e9a5c8aba66444b7b9a7277c9a9dc30b"}',
+      "item_id": "tfmg:cast_iron_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_e9a5c8aba66444b7b9a7277c9a9dc30b",
+      "type": "item_check"
+    }
+  ],
+  "title": "§0Cast iron",
+  "visibility": "NORMAL"
+}

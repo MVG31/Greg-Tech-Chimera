@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "Ultra Ultra Low Voltage circuit? its an create circuit but also need for LV cirucit and some GT recipes",
+  "icon_item": "create:electron_tube",
+  "id": "electron_tube",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1256,
+  "positionY": -120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "casein_plastic",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Electron Tube"',
+      "item_id": "create:electron_tube",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8ace0e9c0a3a4a7e8cb0875519f569ac",
+      "type": "item_check"
+    }
+  ],
+  "title": "electron tube",
+  "visibility": "NORMAL"
+}

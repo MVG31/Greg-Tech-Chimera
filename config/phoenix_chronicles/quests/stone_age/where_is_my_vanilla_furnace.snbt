@@ -1,0 +1,60 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "In Gt:C; We removed the vanilla furnace —you're either going to love this new boi or hate him...",
+  "icon_item": "gtceu:primitive_furnace",
+  "id": "where_is_my_vanilla_furnace",
+  "node_size": "LARGE",
+  "parent": "straw",
+  "positionX": 600,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "straw",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "mud_block",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 16,
+      "item_id": "gtceu:small_coal_dust",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_c290fea348a04b7dbb9532e5ac40c43e"}',
+      "item_id": "gtceu:primitive_furnace",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_c290fea348a04b7dbb9532e5ac40c43e",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 28,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_fb53a9e4306d4658b5a26d29db9a3936"}',
+      "item_id": "minecraft:mud_bricks",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_fb53a9e4306d4658b5a26d29db9a3936",
+      "type": "item_check"
+    }
+  ],
+  "title": "Primitive Furnace!",
+  "visibility": "NORMAL"
+}

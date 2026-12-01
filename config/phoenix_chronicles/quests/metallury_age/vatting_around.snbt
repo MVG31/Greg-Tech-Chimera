@@ -1,0 +1,107 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "vats are basiclly chemical reactors but needs more parts for heat mixing centrifuge etc etc, you will need this big boy for making your first plastic! however for inputing item you can use chute/hopper same for outputting for input liquids you can use drums I recommending using gold ones becuase they are acid proff and you can autoput any drum with screwdriver it will autoput from bellow you can use gold pipes and you can use use pumps to output liquid output and you can use filters create/GT important thing is don't forget this §4for acids you need acid proof materials!",
+  "icon_item": "tfmg:cast_iron_chemical_vat",
+  "id": "vatting_around",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 864,
+  "positionY": -200,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "alchemy_way",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "collecting_air",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Mechanical Pump"',
+      "item_id": "create:mechanical_pump",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_c69298b216934bc9839c3f84e50bd531",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '"Collect Cast Iron Chemical Vat"',
+      "item_id": "tfmg:cast_iron_chemical_vat",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_10fd7b6f09bc434eb4e71edc7d461305",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Blaze Burner"',
+      "item_id": "create:blaze_burner",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8f5b905c7edd487e812403f658c55b0c",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Smart Fluid Pipe"',
+      "item_id": "create:smart_fluid_pipe",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_407b663fca834cd98667e31ee03384c8",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Fluid Pipe"',
+      "item_id": "create:fluid_pipe",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_c998f14fe8ef43e1b9c0c7af47381eb8",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Industrial Mixer"',
+      "item_id": "tfmg:industrial_mixer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_fd0588c2c10c4a6fa807f58f9a1725e3",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Mixer Blade"',
+      "item_id": "tfmg:mixer_blade",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_39e798df6e504826a730d7403b74b36b",
+      "type": "item_check"
+    }
+  ],
+  "title": "vatting around",
+  "visibility": "NORMAL"
+}

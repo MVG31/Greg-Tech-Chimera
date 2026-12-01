@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "pit kiln but better, alloy smelter its gives full yield and have mold recipes for faster part crafting",
+  "icon_item": "gtceu:hp_steam_alloy_smelter",
+  "id": "alloy_smelter",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1384,
+  "positionY": -112,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_machinery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Alloy Smelter"',
+      "item_id": "gtceu:hp_steam_alloy_smelter",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_7c766f2dc4d849b38bdd04dd6e5a95e8",
+      "type": "item_check"
+    }
+  ],
+  "title": "alloy smelter",
+  "visibility": "NORMAL"
+}

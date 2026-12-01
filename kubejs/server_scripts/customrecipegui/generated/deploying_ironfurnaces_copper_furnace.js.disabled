@@ -1,0 +1,7 @@
+// [customrecipe] type=Deploying | out=ironfurnaces:copper_furnace | in=minecraft:furnace+minecraft:copper_block
+ServerEvents.recipes(event => {
+  event.recipes.create.deploying(
+    ['ironfurnaces:copper_furnace'],
+    ['minecraft:furnace', 'minecraft:copper_block']
+  )
+})

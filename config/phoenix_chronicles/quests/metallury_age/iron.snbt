@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "Humanity arrived here in 3500 B.C.",
+  "icon_item": "minecraft:iron_ingot",
+  "id": "iron",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 375,
+  "positionY": 120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "primitive_blast_furnace",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_64580871ff6d465c9a9c7182900fb97e"}',
+      "item_id": "minecraft:iron_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_64580871ff6d465c9a9c7182900fb97e",
+      "type": "item_check"
+    }
+  ],
+  "title": "Iron",
+  "visibility": "NORMAL"
+}

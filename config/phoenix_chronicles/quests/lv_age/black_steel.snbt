@@ -1,0 +1,40 @@
+{
+  "chapter": "LV_AGE",
+  "description": "its an steel alloy will be used a lot in this pack for now you need for freezer and EOPBF and you need freezer for cooled down ingot",
+  "icon_item": "gtceu:black_steel_dust",
+  "id": "black_steel",
+  "parent": "mixer",
+  "positionX": -30,
+  "positionY": 408,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "mixer",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "electric_blast_furnace_aka_ebf",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Black Steel Dust"',
+      "item_id": "gtceu:black_steel_dust",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_41457d3e1c89492dae479e615d88e043",
+      "type": "item_check"
+    }
+  ],
+  "title": "Black Steel",
+  "visibility": "NORMAL"
+}

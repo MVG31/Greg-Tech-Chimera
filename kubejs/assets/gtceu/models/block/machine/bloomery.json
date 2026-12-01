@@ -1,0 +1,50 @@
+﻿{
+    "parent":  "minecraft:block/block",
+    "machine":  "gtceu:bloomery",
+    "texture_overrides":  {
+                              "all":  "minecraft:block/mud_bricks"
+                          },
+    "variants":  {
+                     "recipe_logic_status=idle":  {
+                                                      "model":  {
+                                                                    "textures":  {
+                                                                                     "overlay_front_emissive":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front_emissive",
+                                                                                     "all":  "minecraft:block/mud_bricks",
+                                                                                     "overlay_front":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front"
+                                                                                 },
+                                                                    "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                }
+                                                  },
+                     "recipe_logic_status=suspend":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front_emissive",
+                                                                                        "all":  "minecraft:block/mud_bricks",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     },
+                     "recipe_logic_status=waiting":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front_active_emissive",
+                                                                                        "all":  "minecraft:block/mud_bricks",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front_active"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     },
+                     "recipe_logic_status=working":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front_active_emissive",
+                                                                                        "all":  "minecraft:block/mud_bricks",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/primitive_blast_furnace/overlay_front_active"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     }
+                 },
+    "loader":  "gtceu:machine"
+}

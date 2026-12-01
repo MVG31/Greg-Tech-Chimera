@@ -1,0 +1,209 @@
+{
+  "chapter": "LV_AGE",
+  "description": "a machine for process ore dusts for thier's special peripheral materials like germanium gallium etc",
+  "id": "electric_ore_process_blast_furnace_aka_eopbf",
+  "node_size": "LARGE",
+  "parent": "black_steel_ingot",
+  "positionX": 184,
+  "positionY": 608,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "black_steel_ingot",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 21,
+      "item_id": "gtceu:raw_chromite",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 16,
+      "item_id": "gtceu:raw_sphalerite",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 16,
+      "item_id": "gtceu:raw_galena",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Electric Ore Process Blast Furnace"',
+      "item_id": "gtceu:gtc_electric_ore_process_blast_furnace",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_b8f515ac2a054c32907bc2645964df2d",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Heavy Machinery Casing"',
+      "item_id": "tfmg:heavy_machinery_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_38cc1780a55e4f3b89eab9d819d88f9e",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Heat Proof Invar Machine Casing"',
+      "item_id": "gtceu:heatproof_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_22f59fbaf87344739269904600e47526",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Maintenance Hatch"',
+      "item_id": "gtceu:maintenance_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_ccf7ccaef1244441ae1d3ab3afa37a49",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Energy Hatch"',
+      "item_id": "gtceu:lv_energy_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_43196f438e644980abb4d5d6d6b10e7b",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Input Bus"',
+      "item_id": "gtceu:lv_input_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_7b22f13065dd46e5ab92c65fb18ae6cf",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Input Hatch"',
+      "item_id": "gtceu:lv_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_44d8f051fcaa4193ab619f555ffcdeea",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Output Bus"',
+      "item_id": "gtceu:lv_output_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_fea6b4247d8f4c478533ab43401702bb",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Output Hatch"',
+      "item_id": "gtceu:lv_output_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_420eca79abbd46d9802a908b62c7fd79",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Cast Iron Frame"',
+      "item_id": "tfmg:cast_iron_frame",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_b44e8d5eee18485a9816f1b96c3b2bf7",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Fireproof Chemical Vat"',
+      "item_id": "tfmg:fireproof_chemical_vat",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_39db8db5c70a405ca69c00306b6e0cb2",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Steel Pipe Casing"',
+      "item_id": "gtceu:steel_pipe_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_e279b65f1d944333b459dacfc4fcdb08",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Solid Machine Casing"',
+      "item_id": "gtceu:solid_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_aeae31cf8c694b898b362c5fbd280613",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Zinc Frame"',
+      "item_id": "tfmg:zinc_frame",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_f129ab00261644fd87ed9ccf1282c8c7",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Steel Firebox Casing"',
+      "item_id": "gtceu:steel_firebox_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_27cea392ec03444897efe8dfde2890d1",
+      "type": "item_check"
+    }
+  ],
+  "title": 'Electric Ore Process Blast Furnace aka "EOPBF"',
+  "visibility": "NORMAL"
+}

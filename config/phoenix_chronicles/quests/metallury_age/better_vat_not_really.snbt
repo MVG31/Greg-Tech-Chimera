@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "its and steel vat its needs steel and nickel instead of cast iron and lead however things can be change in future for now it just decorative or variant vat",
+  "icon_item": "tfmg:steel_chemical_vat",
+  "id": "better_vat_not_really",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 983,
+  "positionY": -104,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steel_way",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_94199227a0124a328f7cbc1bcf47f2e9",
+      "type": "checkmark"
+    }
+  ],
+  "title": "better vat (not really)",
+  "visibility": "NORMAL"
+}

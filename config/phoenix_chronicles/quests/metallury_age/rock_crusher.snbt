@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "free cobblestone generator download no virus no consumable items 4k download now, yeah just a cobblestone generator but uses steam",
+  "icon_item": "gtceu:hp_steam_rock_crusher",
+  "id": "rock_crusher",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1384,
+  "positionY": 184,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_machinery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Rock Crusher"',
+      "item_id": "gtceu:hp_steam_rock_crusher",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_6f0fba465d5c4b098357f477c7c67012",
+      "type": "item_check"
+    }
+  ],
+  "title": "rock crusher",
+  "visibility": "NORMAL"
+}

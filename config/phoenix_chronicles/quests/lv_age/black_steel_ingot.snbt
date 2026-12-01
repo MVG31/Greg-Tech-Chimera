@@ -1,0 +1,36 @@
+{
+  "chapter": "LV_AGE",
+  "description": "you can build your EOPBF with this one!",
+  "icon_item": "gtceu:black_steel_ingot",
+  "id": "black_steel_ingot",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 64,
+  "positionY": 608,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "freezer",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Black Steel Ingot"',
+      "item_id": "gtceu:black_steel_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_b0842cc948df4554b54f0553ac922eb0",
+      "type": "item_check"
+    }
+  ],
+  "title": "black steel ingot",
+  "visibility": "NORMAL"
+}

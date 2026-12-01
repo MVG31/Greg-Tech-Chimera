@@ -1,0 +1,45 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": 'this plastic is still mooing, casein plastic will be your first plastic, not first plastic ever made just "your\'s first plastic" you need it for LV parts and create logistic so you can have big inventory but not autocrafting until LV you will need resin and acetic acid by ethanol too! also milk ofc',
+  "id": "casein_plastic",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1256,
+  "positionY": -201,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "biomass_and_ethanol",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "acetic_acid",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "sapper",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 6,
+      "description": '"Collect 6x Casein Plastic Ingot"',
+      "item_id": "gtceu:casein_plastic_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_6c25b4a3ae654db582f5079f68c6f744",
+      "type": "item_check"
+    }
+  ],
+  "title": "casein plastic",
+  "visibility": "NORMAL"
+}

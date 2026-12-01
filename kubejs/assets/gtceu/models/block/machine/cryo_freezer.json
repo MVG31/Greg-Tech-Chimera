@@ -1,0 +1,50 @@
+﻿{
+    "parent":  "minecraft:block/block",
+    "machine":  "gtceu:cryo_freezer",
+    "texture_overrides":  {
+                              "all":  "kubejs:block/cryosteel_casing"
+                          },
+    "variants":  {
+                     "recipe_logic_status=idle":  {
+                                                      "model":  {
+                                                                    "textures":  {
+                                                                                     "overlay_front_emissive":  "gtceu:block/multiblock/vacuum_freezer/overlay_front_emissive",
+                                                                                     "all":  "kubejs:block/cryosteel_casing",
+                                                                                     "overlay_front":  "gtceu:block/multiblock/vacuum_freezer/overlay_front"
+                                                                                 },
+                                                                    "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                }
+                                                  },
+                     "recipe_logic_status=suspend":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/vacuum_freezer/overlay_front_emissive",
+                                                                                        "all":  "kubejs:block/cryosteel_casing",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/vacuum_freezer/overlay_front"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     },
+                     "recipe_logic_status=waiting":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/vacuum_freezer/overlay_front_active_emissive",
+                                                                                        "all":  "kubejs:block/cryosteel_casing",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/vacuum_freezer/overlay_front_active"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     },
+                     "recipe_logic_status=working":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/vacuum_freezer/overlay_front_active_emissive",
+                                                                                        "all":  "kubejs:block/cryosteel_casing",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/vacuum_freezer/overlay_front_active"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     }
+                 },
+    "loader":  "gtceu:machine"
+}

@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "Humanity discovered this 4,000 years ago",
+  "icon_item": "sophisticatedbackpacks:alchemy_upgrade",
+  "id": "alchemy_way",
+  "node_size": "LARGE",
+  "parent": "cast_iron",
+  "positionX": 720,
+  "positionY": -200,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "cast_iron",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '{"translate":"phoenix_chronicles.task.task_checkmark_22fb6082eb2d4a6f97a8bc0cc6682cc7"}',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_22fb6082eb2d4a6f97a8bc0cc6682cc7",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Alchemy Way",
+  "visibility": "NORMAL"
+}

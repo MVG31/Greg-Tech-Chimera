@@ -1,0 +1,37 @@
+{
+  "background": "aurora",
+  "chapter": "STONE_AGE",
+  "description": "Copper's cousin",
+  "icon_item": "gtceu:bronze_ingot",
+  "id": "bronze",
+  "node_size": "HUGE",
+  "parent": "pit_kiln",
+  "positionX": 1125,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "pit_kiln",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "HEXAGON",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 2,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_83ba490ce5e6459597a913c806b08929"}',
+      "item_id": "gtceu:bronze_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_83ba490ce5e6459597a913c806b08929",
+      "type": "item_check"
+    }
+  ],
+  "title": "A new age begins",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,52 @@
+#Enable debug mode (shows atom indices)
+debugMode = false
+
+[general]
+	#Enable the mod
+	enabled = true
+	#Only show molecule/alloy tooltips when holding Shift
+	onlyShowOnShift = false
+
+[color]
+	#Enable formula coloring
+	colors = true
+	#Use material colors for elements
+	useMaterialColors = true
+	#Default color if material color is not found (e.g., '§e')
+	defaultColor = "§e"
+	#Minimum brightness for colors (0.0 to 1.0)
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	minimumBrightness = 0.1
+
+[molecule]
+	#Show molecule tooltips
+	showMolecules = true
+	#Scale of the molecule tooltip (10 to 50)
+	# Default: 20
+	# Range: 10 ~ 50
+	moleculeScale = 20
+	#Benzene ring rendering mode: DOUBLE_BONDS or CIRCLE
+	benzeneCircle = "DOUBLE_BONDS"
+	#Enable molecule spinning animation
+	spinMolecules = true
+	#Multiplier for spin speed
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	spinSpeedMultiplier = 1.0
+
+[alloy]
+	#Show alloy tooltips
+	showAlloys = true
+	#Radius of the alloy pie chart (25 to 50)
+	# Default: 32
+	# Range: 25 ~ 50
+	pieChartRadius = 32
+	#Recursively resolve alloy components
+	recursive = true
+	#Calculate alloy parts by mass
+	partsByMass = true
+
+[fun]
+	#Enable aromantic benzene (rainbow colors)
+	aromanticBenzene = false

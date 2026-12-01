@@ -1,0 +1,32 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "GT:C; This is an expert-level modpack. We’re aiming to create a total of 12 tiers (The Modpack, in its early versions) I hope you have fun playing our modpack!!",
+  "icon_item": "nenus_pop_plushies:teto_plushie",
+  "id": "a",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -75,
+  "positionY": -125,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ah_shit_here_we_go_again",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "body": "",
+      "description": '{"translate":"phoenix_chronicles.task.task_info_250766c030bf4d6fa979990fcf21c8bc"}',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_250766c030bf4d6fa979990fcf21c8bc",
+      "type": "info"
+    }
+  ],
+  "title": "About GT:C",
+  "visibility": "NORMAL"
+}

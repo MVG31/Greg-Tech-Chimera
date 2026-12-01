@@ -1,0 +1,75 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "building the furnace for melting iron to make Steel, you need build 3, 5-8, 3 long/lenght block at the very bottom and output at very bottom in the middle of the side, leave one block of empty space; place reinforcements equal in height to the structure at the corners; and position a hatch just below the top layer, you can think of it as being somewhat similar to a GregTech blast furnace, you also need pump to output hatch in very bottom  and filters for filterting liquid steel and molten slag with casting tables you can automate them with hopper/chute + item pipes if you need and chest same for inputting raw materials",
+  "icon_item": "tfmg:blast_furnace_output",
+  "id": "blast_furnace_for_steel",
+  "node_size": "LARGE",
+  "node_size_px": 48,
+  "parent": "fireproof_bricks",
+  "positionX": 864,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "fireproof_bricks",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "spicy_air",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Blast Furnace Output"',
+      "item_id": "tfmg:blast_furnace_output",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_eb58c21e6774416494d4e1fed136edbb",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Fireproof Bricks"',
+      "item_id": "tfmg:fireproof_bricks",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_59ac407873f443e6b40ef1cf83767785",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Blast Furnace Hatch"',
+      "item_id": "tfmg:blast_furnace_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_4f0bcecabaa14b759acab9e0f4009f34",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Fireproof Brick Reinforcement"',
+      "item_id": "tfmg:fireproof_brick_reinforcement",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_dee0e1ac104642c5843aba905fb9209d",
+      "type": "item_check"
+    }
+  ],
+  "title": "Blast furnace for Steel",
+  "visibility": "NORMAL"
+}

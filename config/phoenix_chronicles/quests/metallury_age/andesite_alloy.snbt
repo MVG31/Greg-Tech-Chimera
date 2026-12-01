@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "The pride and joy of Create",
+  "icon_item": "create:andesite_alloy",
+  "id": "andesite_alloy",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 500,
+  "positionY": 120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "iron",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_bba3cfa72afc4ba5be4ef3a0a1fa11c8"}',
+      "item_id": "create:andesite_alloy",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_bba3cfa72afc4ba5be4ef3a0a1fa11c8",
+      "type": "item_check"
+    }
+  ],
+  "title": "Andesite Alloy",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,35 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "In order to get mud, throw dirt in a water",
+  "id": "mud_block",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": -100,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "youll_use_them_for_a_long_time..",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_eb98778c5fac42618fc20b68bf277a27"}',
+      "item_id": "minecraft:mud",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_eb98778c5fac42618fc20b68bf277a27",
+      "type": "item_check"
+    }
+  ],
+  "title": "Mud Block",
+  "visibility": "NORMAL"
+}

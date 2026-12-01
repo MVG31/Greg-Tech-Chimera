@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "vinegar's acid, its also need for making casein plastic and you will get cheaper and better recipes soon!",
+  "icon_item": "gtceu:acetic_acid_bucket",
+  "id": "acetic_acid",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1112,
+  "positionY": -104,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "biomass_and_ethanol",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "mother_of_acids",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_eecf3646aef9434abb67c51aae980b3f",
+      "type": "checkmark"
+    }
+  ],
+  "title": "acetic acid",
+  "visibility": "NORMAL"
+}

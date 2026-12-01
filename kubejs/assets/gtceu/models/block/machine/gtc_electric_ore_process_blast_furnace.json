@@ -1,0 +1,51 @@
+﻿{
+    "parent":  "minecraft:block/block",
+    "machine":  "gtceu:gtc_electric_ore_process_blast_furnace",
+    "texture_overrides":  {
+                              "all":  "tfmg:block/heavy_machinery_casing"
+                          },
+    "variants":  {
+                     "recipe_logic_status=idle":  {
+                                                      "model":  {
+                                                                    "textures":  {
+                                                                                     "overlay_front_emissive":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front_emissive",
+                                                                                     "all":  "tfmg:block/heavy_machinery_casing",
+                                                                                     "overlay_front":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front"
+                                                                                 },
+                                                                    "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                }
+                                                  },
+                     "recipe_logic_status=suspend":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front_emissive",
+                                                                                        "all":  "tfmg:block/heavy_machinery_casing",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     },
+                     "recipe_logic_status=waiting":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front_active_emissive",
+                                                                                        "all":  "tfmg:block/heavy_machinery_casing",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front_active"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     },
+                     "recipe_logic_status=working":  {
+                                                         "model":  {
+                                                                       "textures":  {
+                                                                                        "overlay_front_emissive":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front_active_emissive",
+                                                                                        "all":  "tfmg:block/heavy_machinery_casing",
+                                                                                        "overlay_front":  "gtceu:block/multiblock/gcym/blast_alloy_smelter/overlay_front_active"
+                                                                                    },
+                                                                       "parent":  "gtceu:block/machine/template/cube_all/sided"
+                                                                   }
+                                                     }
+                 },
+    "loader":  "gtceu:machine"
+}
+

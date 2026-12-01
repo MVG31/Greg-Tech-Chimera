@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "New tools",
+  "icon_item": "gtceu:bronze_hammer",
+  "id": "bronze_tools",
+  "node_size": "LARGE",
+  "parent": "bronze_2",
+  "positionX": -125,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "bronze_2",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '{"translate":"phoenix_chronicles.task.task_checkmark_83cc095888204fb793fbe9ae39c4a7c9"}',
+      "optional": 1b,
+      "task_id": "phoenix_chronicles:task_checkmark_83cc095888204fb793fbe9ae39c4a7c9",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Bronze Tools",
+  "visibility": "NORMAL"
+}

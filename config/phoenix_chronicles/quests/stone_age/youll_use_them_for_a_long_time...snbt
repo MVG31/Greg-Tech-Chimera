@@ -1,0 +1,60 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "In GT:C, we removed Minecraft's default tools—only the wooden ones remain!",
+  "icon_item": "minecraft:wooden_pickaxe",
+  "id": "youll_use_them_for_a_long_time..",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 300,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "punching_a_tree_again",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_filter_item_071c73587fe240449403b8f01d5efa64"}',
+      "filter": {
+        "filter_type": "any_of",
+        "filters": [
+          {
+            "filter_type": "exact",
+            "item": "minecraft:wooden_sword"
+          },
+          {
+            "filter_type": "exact",
+            "item": "minecraft:wooden_shovel"
+          },
+          {
+            "filter_type": "exact",
+            "item": "minecraft:wooden_pickaxe"
+          },
+          {
+            "filter_type": "exact",
+            "item": "minecraft:wooden_axe"
+          },
+          {
+            "filter_type": "exact",
+            "item": "minecraft:wooden_hoe"
+          }
+        ]
+      },
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_filter_item_071c73587fe240449403b8f01d5efa64",
+      "type": "filter_item"
+    }
+  ],
+  "title": "Wooden Tools",
+  "visibility": "NORMAL"
+}

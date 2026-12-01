@@ -1,0 +1,180 @@
+{
+  "chapter": "LV_AGE",
+  "description": "EBF is an multiblock machine can overclock with 2 energy hatches to next voltage tier (2 LV energy hatch = MV tier) its means you need 4A LV power, it can use different coils for different heat value and so much more this machine will be your cow machine you will need lot of more milking and it is used for making dust to ingot recipes and so much more! check out EMI for multi structure",
+  "icon_item": "gtceu:electric_blast_furnace",
+  "id": "electric_blast_furnace_aka_ebf",
+  "node_size": "HUGE",
+  "parent": "none",
+  "positionX": 64,
+  "positionY": 408,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "assembler",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "mixer",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "lathe",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "bender",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "forming_press",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "wiremill",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "gtceu:terminal",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 16,
+      "item_id": "gtceu:damascus_steel_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 2,
+      "item_id": "frenchdelight:big_baguette_sandwich",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "PENTAGON",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"Collect Cupronickel Coil Block"',
+      "item_id": "gtceu:cupronickel_coil_block",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_eb0a8c4e375044e9a8ac253d4c9ce2fe",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Heat Proof Invar Machine Casing"',
+      "item_id": "gtceu:heatproof_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_d24f475b4307455abf2b38c5bb5d08cb",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Electric Blast Furnace"',
+      "item_id": "gtceu:electric_blast_furnace",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_11dff99ee86f4878b692385da16eda74",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Maintenance Hatch"',
+      "item_id": "gtceu:maintenance_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_a320881ffbed43aeae49899d3f71756e",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Muffler Hatch §7LV"',
+      "item_id": "gtceu:lv_muffler_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_29b42cab006e47929698f346d0853d36",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Input Bus"',
+      "item_id": "gtceu:lv_input_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_0a3131a03c2c4fbe9568e94c5ad6b6a3",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Input Hatch"',
+      "item_id": "gtceu:lv_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8e02c470f92746d6b05c75ad9a0d1e2a",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Output Bus"',
+      "item_id": "gtceu:lv_output_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_c10d7b250ec5464e92cd31f8076c6919",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Output Hatch"',
+      "item_id": "gtceu:lv_output_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_9d32608a3cd5492aba0e0415fdc8dfa3",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 2,
+      "description": '"Collect §7LV Energy Hatch"',
+      "item_id": "gtceu:lv_energy_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_638dea6cc85d497790b1fa0b9f6f728e",
+      "type": "item_check"
+    }
+  ],
+  "title": 'Electric Blast Furnace aka "EBF"',
+  "visibility": "NORMAL"
+}

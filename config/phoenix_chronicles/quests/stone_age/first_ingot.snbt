@@ -1,0 +1,45 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "You'll need a lot of these, you can find copper ore dusts for making copper ingot in start until you make a pickaxe",
+  "icon_item": "minecraft:copper_ingot",
+  "id": "first_ingot",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 725,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "where_is_my_vanilla_furnace",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 8,
+      "item_id": "minecraft:cooked_beef",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_26803416c0754c2b81db0449fe8678f0"}',
+      "item_id": "minecraft:copper_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_26803416c0754c2b81db0449fe8678f0",
+      "type": "item_check"
+    }
+  ],
+  "title": "First ingot",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,55 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "a primitive iron furnace that reduces iron",
+  "icon_item": "gtceu:bloomery",
+  "id": "bloomery",
+  "node_size": "LARGE",
+  "parent": "new_quest_1",
+  "positionX": 256,
+  "positionY": -120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "new_quest_1",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 24,
+      "item_id": "gtceu:calcite_dust",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Bloomery"',
+      "item_id": "gtceu:bloomery",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_a1d6acb0313a4535a45f228c885e1c13",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 24,
+      "description": '"Collect Mud Bricks"',
+      "item_id": "minecraft:mud_bricks",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8bf4c0c033c441cd95699ccda62f2d56",
+      "type": "item_check"
+    }
+  ],
+  "title": "Bloomery",
+  "visibility": "NORMAL"
+}

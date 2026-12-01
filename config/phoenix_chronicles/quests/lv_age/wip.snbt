@@ -1,0 +1,29 @@
+{
+  "chapter": "LV_AGE",
+  "description": "the other tiers will be added later this is the END (not the Minecraft boime one)",
+  "id": "wip",
+  "parent": "germanium_transistors",
+  "positionX": 64,
+  "positionY": 796,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "germanium_transistors",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"yes I understand"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_4bf86df437ec410fb76ab6049064b859",
+      "type": "checkmark"
+    }
+  ],
+  "title": "WIP",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,61 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "Please don't worry about the EMI multi-block data; this multiblock does not require a steam input or output",
+  "icon_item": "gtceu:pit_kiln_foundry",
+  "id": "pit_kiln",
+  "node_size": "LARGE",
+  "parent": "copper_tools",
+  "positionX": 1000,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "copper_tools",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "farmersdelight:chicken_sandwich",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 9,
+      "item_id": "minecraft:charcoal",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_fee77116417e48aa85b5d648cd0ea7e1"}',
+      "item_id": "gtceu:pit_kiln_foundry",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_fee77116417e48aa85b5d648cd0ea7e1",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 25,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_9d883d9a437c480da39941c94237e158"}',
+      "item_id": "minecraft:mud_bricks",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_9d883d9a437c480da39941c94237e158",
+      "type": "item_check"
+    }
+  ],
+  "title": "Pit kiln",
+  "visibility": "NORMAL"
+}

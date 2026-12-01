@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "another way for making rubber but it can't make liquid recipes",
+  "icon_item": "gtceu:hp_steam_extractor",
+  "id": "extractor",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1384,
+  "positionY": -168,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_machinery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Extractor"',
+      "item_id": "gtceu:hp_steam_extractor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_267a3ef0b5784fb387be1c83aad18b5b",
+      "type": "item_check"
+    }
+  ],
+  "title": "extractor",
+  "visibility": "NORMAL"
+}

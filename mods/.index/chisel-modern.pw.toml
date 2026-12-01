@@ -1,0 +1,33 @@
+filename = 'chisel-1.21.1-NeoForge-1.4.1.jar'
+name = 'Chisel Modern'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'chisel-1.21.1-NeoForge-1.4.1.jar'
+
+[download]
+hash = '371ea3c218b6c218a2dd2aa641c26f964c26f533'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8780015
+project-id = 1392308
+
+[[x-prismlauncher-dependencies]]
+addonId = '1264423'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '386134'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '267602'
+type = 'REQUIRED'

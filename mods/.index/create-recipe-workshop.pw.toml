@@ -1,0 +1,25 @@
+filename = 'CreateRecipeWorkshop.jar'
+name = 'Create: Recipe Workshop'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '72a868aee5b3a61e1245c8ea0b0d2b7ba8fc5968aa022963b00cf488ab5c38329ac6b06e95b4199d318cf66cbe424afa31b8f6b5ea66dd7222f8ab13ea2e0672'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WS57XV05/versions/7asfaLGD/CreateRecipeWorkshop.jar'
+
+[update.modrinth]
+mod-id = 'WS57XV05'
+version = '7asfaLGD'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T38eAZQC'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'umyGl7zF'
+type = 'REQUIRED'

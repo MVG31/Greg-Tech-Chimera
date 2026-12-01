@@ -1,0 +1,30 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "hmmm salty you n",
+  "id": "hydrochloric_acid",
+  "node_size": "LARGE",
+  "parent": "mother_of_acids",
+  "positionX": 1112,
+  "positionY": -248,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "mother_of_acids",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_7e9b92fdf1c54b21a8e41e1604a85f2e",
+      "type": "checkmark"
+    }
+  ],
+  "title": "hydrochloric acid",
+  "visibility": "NORMAL"
+}

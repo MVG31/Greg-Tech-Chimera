@@ -1,0 +1,36 @@
+{
+  "chapter": "LV_AGE",
+  "description": "not the arc reactor from iron man but it will make some recipes cheaper and you will forget about the bloomery after this machine",
+  "icon_item": "gtceu:lv_arc_furnace",
+  "id": "arc_furnace",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -216,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Arc Furnace §r"',
+      "item_id": "gtceu:lv_arc_furnace",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_f738aeb83c974fda825d53ef2b672077",
+      "type": "item_check"
+    }
+  ],
+  "title": "arc furnace",
+  "visibility": "NORMAL"
+}

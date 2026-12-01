@@ -1,0 +1,18 @@
+filename = 'french_delight_update_3.jar'
+name = 'French Delight'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1-Snapshot', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'french_delight_1.21.1.92_update_3'
+
+[download]
+hash = '48d7cc5e131586542b43aab94c86a64a182c6505'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8989862
+project-id = 1537677

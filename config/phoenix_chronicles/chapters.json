@@ -1,0 +1,18 @@
+{
+  "METALLURY_AGE": {
+    "style": "DOT_GRID",
+    "display_name": "Metallury Age",
+    "icon": "gtceu:black_steel_ingot"
+  },
+  "LV_AGE": {
+    "style": "DOT_GRID",
+    "display_name": "LV Age",
+    "icon": "gtceu:lv_wiremill"
+  },
+  "STONE_AGE": {
+    "style": "DOT_GRID",
+    "name_color": "#303030",
+    "display_name": "Stone Age",
+    "icon": "minecraft:stone"
+  }
+}

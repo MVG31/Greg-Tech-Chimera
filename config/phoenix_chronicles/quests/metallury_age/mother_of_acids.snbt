@@ -1,0 +1,31 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "sulfuric acid is your first acid to make and work with it you will need gold drums to store it or create fluid tanks you will need lot of sulfur water and saltpeter",
+  "icon_item": "gtceu:sulfuric_acid_bucket",
+  "id": "mother_of_acids",
+  "node_size": "LARGE",
+  "parent": "vatting_around",
+  "positionX": 984,
+  "positionY": -200,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "vatting_around",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_98bf7c6cbf5649319b930351d9eeaea3",
+      "type": "checkmark"
+    }
+  ],
+  "title": "§6mother of acids",
+  "visibility": "NORMAL"
+}

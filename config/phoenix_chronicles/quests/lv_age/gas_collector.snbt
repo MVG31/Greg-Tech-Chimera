@@ -1,0 +1,36 @@
+{
+  "chapter": "LV_AGE",
+  "description": "collecting air, again, however you can use your old air intakes for making air for nitrogen or other things if you use this machine for recipe",
+  "icon_item": "gtceu:lv_gas_collector",
+  "id": "gas_collector",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 184,
+  "positionY": 416,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "centrifuge",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Gas Collector §r"',
+      "item_id": "gtceu:lv_gas_collector",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_d209b10280364888b5a0842344ab26db",
+      "type": "item_check"
+    }
+  ],
+  "title": "gas collector",
+  "visibility": "NORMAL"
+}

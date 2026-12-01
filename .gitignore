@@ -1,0 +1,58 @@
+# Minecraft mods and downloaded runtime files
+mods/*
+!mods/.index/
+!mods/.index/**
+bin/
+natives/
+.pg-native/
+downloads/
+server-resource-packs/
+
+# Worlds and generated runtime state
+saves/
+logs/
+crash-reports/
+backups/
+screenshots/
+shaderpacks/
+resourcepacks/
+
+# Build output and caches
+**/build/
+**/.gradle/
+run/
+.cache/
+.mixin.out/
+local/
+
+# Personal client state
+config/inventoryprofilesnext/
+config/fancymenu/user_variables.db
+fancymenu_data/last_world.fmdata
+emi/
+jei/
+journeymap/
+xaero/
+options.txt
+servers.dat
+servers.dat_old
+usercache.json
+usernamecache.json
+command_history.txt
+hotbar.nbt
+emi.json
+patchouli_data.json
+cgs-options.txt
+packet.txt
+.qmenu_opened.marker
+
+# Local backups and IDE state
+*.bak
+*.bak-*
+kubejs/server_scripts/work/
+.idea/
+.vscode/
+
+# Secrets and vendored third-party binaries
+config/resourceful-config-web.json
+primitive-furnace-ui-addon/libs/*.jar

@@ -1,0 +1,58 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "for the heat for the stand for the motherland, you need firebox, pipe casing and bronze casing for bloomery",
+  "icon_item": "gtceu:bronze_firebox_casing",
+  "id": "new_quest_1",
+  "node_size": "LARGE",
+  "parent": "bronze_2",
+  "positionX": 132,
+  "positionY": -92,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "bronze_2",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Bronze Pipe Casing"',
+      "item_id": "gtceu:bronze_pipe_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_63e08ef59c924322877b9eee62878ed7",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Bronze Firebox Casing"',
+      "item_id": "gtceu:bronze_firebox_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_ed650a1eea3c435a8f55b686b917bd9d",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Bronze Machine Casing"',
+      "item_id": "gtceu:bronze_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_a718141a0f91480b9e7a3787dba07341",
+      "type": "item_check"
+    }
+  ],
+  "title": "Bronze Machine Blocks",
+  "visibility": "NORMAL"
+}

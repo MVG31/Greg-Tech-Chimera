@@ -1,0 +1,42 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "ethanol is a nourishing food substance, but do not drink it without concentrate with water (or do not drink in first place)",
+  "icon_item": "gtceu:biomass_bucket",
+  "id": "biomass_and_ethanol",
+  "node_size": "LARGE",
+  "parent": "mother_of_acids",
+  "positionX": 1112,
+  "positionY": -200,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "mother_of_acids",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_7f1e6199cce045bd803f5641d2c6e8d2",
+      "type": "checkmark"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Bio Chaff"',
+      "item_id": "gtceu:bio_chaff",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_ea769bbfc5644115bb6b7a3a88627cb6",
+      "type": "item_check"
+    }
+  ],
+  "title": "§abiomass and ethanol",
+  "visibility": "NORMAL"
+}

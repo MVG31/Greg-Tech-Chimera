@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "it's an multi boiler with lot of steam production this big boi can be used to make LV EU without problem or spamming single block boilers",
+  "icon_item": "gtceu:bronze_large_boiler",
+  "id": "large_bronze_boiler_lbb_for_short",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1200,
+  "positionY": -56,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "electron_tube",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Large Bronze Boiler"',
+      "item_id": "gtceu:bronze_large_boiler",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_92a05e4025074c6495cf9fe683496bf2",
+      "type": "item_check"
+    }
+  ],
+  "title": "Large Bronze Boiler, LBB for short",
+  "visibility": "NORMAL"
+}

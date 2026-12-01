@@ -1,0 +1,35 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "this air smells like wood, you need hot air for blast furnace input you can heat air with creosote in the Blast into blast stove it's easy the setup fuel goes to on top air goes to side of stoves, hot air comes from top and carbon dioxde from the side of stove you need pumps and pipes and buffer you can make TFMG coke oven for more speed and more output and easier the automate it is possible the use GT coke oven but you will need more instead of 3 3x3 TFMG coke oven basiclly 3x3x3 TFMG coke oven item input on top with hopper/chute, coal output from doors you need place hopper/chute below the front so it can output automatically and 2 pipe and pump setup for product gas and creosote, one pipe for top one pipe for back side and also use buffer too",
+  "id": "spicy_air",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 864,
+  "positionY": -104,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "collecting_air",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '"Collect Blast Stove"',
+      "item_id": "tfmg:blast_stove",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_3dcd443666b94596a0f1713fdaa37808",
+      "type": "item_check"
+    }
+  ],
+  "title": "spicy air",
+  "visibility": "NORMAL"
+}

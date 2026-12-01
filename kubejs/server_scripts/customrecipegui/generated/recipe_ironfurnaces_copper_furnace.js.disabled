@@ -1,0 +1,15 @@
+// [customrecipe] type=Shaped 3x3 | out=ironfurnaces:copper_furnace | in=gtceu:double_copper_plate,minecraft:furnace
+ServerEvents.recipes(event => {
+  event.shaped(
+    Item.of('ironfurnaces:copper_furnace', 1),
+    [
+      'AAA',
+      'ABA',
+      'AAA'
+    ],
+    {
+      A: 'gtceu:double_copper_plate',
+      B: 'minecraft:furnace'
+    }
+  )
+})

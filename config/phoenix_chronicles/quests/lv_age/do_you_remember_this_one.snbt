@@ -1,0 +1,24 @@
+{
+  "chapter": "LV_AGE",
+  "description": "you can use creostoe or other charcoal/coal products for making bakelite!",
+  "icon_item": "fluidlogistics:fluid_proxy/gtceu/creosote",
+  "id": "do_you_remember_this_one",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -120,
+  "positionY": 696,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"I remember"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_67d1780a183840d99bb9fbffb60f2326",
+      "type": "checkmark"
+    }
+  ],
+  "title": "do you remember this one?",
+  "visibility": "NORMAL"
+}

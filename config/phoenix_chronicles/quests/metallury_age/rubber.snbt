@@ -1,0 +1,45 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "rubber is heart of cable covering",
+  "icon_item": "gtceu:rubber_ingot",
+  "id": "rubber",
+  "parent": "none",
+  "positionX": 1476,
+  "positionY": -212,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "compressor_for_rubber",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "extractor",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "alloy_smelter",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Rubber Ingot"',
+      "item_id": "gtceu:rubber_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_640dd2f8da4743d586d2aba2b51b9be5",
+      "type": "item_check"
+    }
+  ],
+  "title": "rubber",
+  "visibility": "NORMAL"
+}

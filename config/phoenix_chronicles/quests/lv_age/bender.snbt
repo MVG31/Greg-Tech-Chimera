@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_AGE",
+  "description": "1/1 ratio plates and cheaper foils",
+  "icon_item": "gtceu:lv_bender",
+  "id": "bender",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 152,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "lv_parts",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Bender §r"',
+      "item_id": "gtceu:lv_bender",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_6e7e8b82f3ec46318ae8753a2a96f59a",
+      "type": "item_check"
+    }
+  ],
+  "title": "Bender",
+  "visibility": "NORMAL"
+}

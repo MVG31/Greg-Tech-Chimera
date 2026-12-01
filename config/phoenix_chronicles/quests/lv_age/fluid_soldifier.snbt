@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_AGE",
+  "description": "you can use molds to shape them even!",
+  "icon_item": "gtceu:lv_fluid_solidifier",
+  "id": "fluid_soldifier",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 472,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "lv_parts",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Fluid Solidifier §r"',
+      "item_id": "gtceu:lv_fluid_solidifier",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_83ac7ec774c84952b55ac0f78f8ce5e2",
+      "type": "item_check"
+    }
+  ],
+  "title": "fluid soldifier",
+  "visibility": "NORMAL"
+}

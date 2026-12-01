@@ -1,0 +1,125 @@
+{
+  "chapter": "LV_AGE",
+  "description": "beer freezer for cooling down your ingots, this machine only accepts §4SINGLE ENERGY HATCH,",
+  "icon_item": "gtceu:cryo_freezer",
+  "id": "freezer",
+  "node_size": "LARGE",
+  "parent": "cryosteel",
+  "positionX": 64,
+  "positionY": 496,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "cryosteel",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "electric_blast_furnace_aka_ebf",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "gas_collector",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "chemical_bath",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "gtceu:steel_fluid_cell",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Cryo Freezer"',
+      "item_id": "gtceu:cryo_freezer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_fff2e1f248e1456da038cc2ddc6dc0c5",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Cryosteel Casing"',
+      "item_id": "kubejs:cryosteel_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_dffd085775fa4bed9e9423c4a89515b3",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Input Bus"',
+      "item_id": "gtceu:lv_input_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_48ed43356d904eb59cdc39db94e928a4",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Input Hatch"',
+      "item_id": "gtceu:lv_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_6f6e1ac6c0c24e82a488fb974de217b8",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Output Bus"',
+      "item_id": "gtceu:lv_output_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_5389e12770fb423b8973c2d5adb14356",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Maintenance Hatch"',
+      "item_id": "gtceu:maintenance_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_8cf980b874bb48639660f50a6e90b451",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect §7LV Energy Hatch"',
+      "item_id": "gtceu:lv_energy_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_7a5f05c4eb5d4223bb505a7baf2d475c",
+      "type": "item_check"
+    }
+  ],
+  "title": "§3cryofreezer",
+  "visibility": "NORMAL"
+}

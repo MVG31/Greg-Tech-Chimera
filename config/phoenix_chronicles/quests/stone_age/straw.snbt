@@ -1,0 +1,47 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "In order to get straw, cut grass with a knife",
+  "icon_item": "farmersdelight:straw",
+  "id": "straw",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 100,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "youll_use_them_for_a_long_time..",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_484a322407fd42c7a0527b51b90b30b8"}',
+      "item_id": "farmersdelight:flint_knife",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_484a322407fd42c7a0527b51b90b30b8",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_b942a05ee4984db5b78ce372e6fbe8da"}',
+      "item_id": "farmersdelight:straw",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_b942a05ee4984db5b78ce372e6fbe8da",
+      "type": "item_check"
+    }
+  ],
+  "title": "Straw",
+  "visibility": "NORMAL"
+}

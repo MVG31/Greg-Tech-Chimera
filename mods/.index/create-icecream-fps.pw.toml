@@ -1,0 +1,18 @@
+filename = 'createicecream-neoforge-1.21.1-1.1.0.jar'
+name = 'Create IceCream'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'createicecream-neoforge-1.21.1-1.1.0.jar'
+
+[download]
+hash = 'a07548394b1d9245d46701fb20737dbb1b3e1ca5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9242372
+project-id = 1703619

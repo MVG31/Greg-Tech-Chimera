@@ -1,0 +1,35 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "you need this machine for making raw rubber pulp for making rubber or you can use extractor in steam age",
+  "icon_item": "rubberworks:compressor",
+  "id": "compressor_for_rubber",
+  "parent": "none",
+  "positionX": 1316,
+  "positionY": -260,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "sapper",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Compressor"',
+      "item_id": "rubberworks:compressor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_338a03de7a2e485d867d60a98265dd2e",
+      "type": "item_check"
+    }
+  ],
+  "title": "compressor for rubber",
+  "visibility": "NORMAL"
+}

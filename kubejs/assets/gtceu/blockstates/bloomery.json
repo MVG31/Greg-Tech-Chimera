@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gtceu:block/machine/bloomery"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "gtceu:block/machine/bloomery"
+    },
+    "facing=east": {
+      "y": 90,
+      "model": "gtceu:block/machine/bloomery"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "gtceu:block/machine/bloomery"
+    }
+  }
+}

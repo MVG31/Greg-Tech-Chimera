@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "3/2 ratio plate and long rod maker, forge hammer also can be used for crushing crushed ores for making dust version of it faster however I will not recommend for making crushed ore becuase it does'nt gives the extra yield",
+  "icon_item": "gtceu:hp_steam_forge_hammer",
+  "id": "forge_hammer",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1464,
+  "positionY": -48,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "compressor",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Forge Hammer"',
+      "item_id": "gtceu:hp_steam_forge_hammer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_065c596874d44d28909c3e38810f2383",
+      "type": "item_check"
+    }
+  ],
+  "title": "forge hammer",
+  "visibility": "NORMAL"
+}

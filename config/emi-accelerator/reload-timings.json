@@ -1,0 +1,6996 @@
+[
+  {
+    "timestamp": 1796120802865,
+    "reload_number": 11,
+    "total_ms": 4936,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 22
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 63
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 91
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 964
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 527
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 465
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 37
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 13
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 145
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 75
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 278
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 19
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 80
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 308
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 34
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1706
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 1
+      }
+    ],
+    "phases": [
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 0
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 1
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796120797929
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796120797942
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796120797952
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796120798015
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796120800816
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796120801158
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796120802846
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796120802847
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796120802864
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796120802864
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796120802864
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796120802864
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796120802864
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796120802865
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796120802865
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796120802865
+      }
+    ]
+  },
+  {
+    "timestamp": 1796120964929,
+    "reload_number": 12,
+    "total_ms": 12,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 12
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796120964917
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796120964929
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796120964929
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121384496,
+    "reload_number": 1,
+    "total_ms": 21,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "complete",
+        "duration_ms": 20
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121384476
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121384479
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121384492
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121392706,
+    "reload_number": 2,
+    "total_ms": 5544,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 65
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 10
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 62
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 114
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 952
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 31
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 363
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 574
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 1
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 9
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 4
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 72
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 32
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 163
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 110
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 24
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 19
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 310
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 24
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 36
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 14
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 545
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 44
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1808
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 5
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 25
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 4
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121387162
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121387183
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796121387239
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796121387302
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796121390279
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796121390868
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796121392644
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796121392645
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796121392676
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796121392676
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796121392681
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796121392681
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796121392703
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796121392705
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796121392705
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121392706
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121522919,
+    "reload_number": 3,
+    "total_ms": 11,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 11
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121522908
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121522919
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121522919
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121724488,
+    "reload_number": 1,
+    "total_ms": 20,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 20
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121724468
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121724471
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121724483
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121732735,
+    "reload_number": 2,
+    "total_ms": 5453,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 47
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 10
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 57
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 121
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 966
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 35
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 376
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 534
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 3
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 5
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 79
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 24
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 163
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 72
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 337
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 26
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 39
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 10
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 404
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 46
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1906
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 5
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 23
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 3
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121727282
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121727294
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796121727341
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796121727399
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796121730351
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796121730801
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796121732678
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796121732679
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796121732707
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796121732707
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796121732712
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796121732712
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796121732733
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796121732735
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796121732735
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121732735
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121830187,
+    "reload_number": 3,
+    "total_ms": 14,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 14
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121830173
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121830187
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121830187
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121980907,
+    "reload_number": 1,
+    "total_ms": 22,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 22
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121980885
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121980890
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121980903
+      }
+    ]
+  },
+  {
+    "timestamp": 1796121989607,
+    "reload_number": 2,
+    "total_ms": 5883,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 71
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 11
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 64
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 128
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 1100
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 33
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 541
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 603
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 2
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 4
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 99
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 34
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 205
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 99
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 490
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 32
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 66
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 15
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 37
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 307
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 61
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1680
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 5
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 21
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 2
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796121983724
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796121983741
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796121983808
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796121983873
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796121987533
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796121987901
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796121989544
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796121989545
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796121989581
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796121989581
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796121989586
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796121989586
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796121989605
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796121989607
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796121989607
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796121989607
+      }
+    ]
+  },
+  {
+    "timestamp": 1796122150705,
+    "reload_number": 3,
+    "total_ms": 12,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 12
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796122150693
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796122150705
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796122150705
+      }
+    ]
+  },
+  {
+    "timestamp": 1796139449043,
+    "reload_number": 1,
+    "total_ms": 34,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 1
+      },
+      {
+        "name": "complete",
+        "duration_ms": 33
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796139449010
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796139449017
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796139449036
+      }
+    ]
+  },
+  {
+    "timestamp": 1796139460139,
+    "reload_number": 2,
+    "total_ms": 8215,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 64
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 66
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 85
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 1756
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 1411
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 46
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 701
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 691
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 1
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 4
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 66
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 30
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 177
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 87
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 19
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 504
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 38
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 52
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 15
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 303
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 69
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1847
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 5
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 24
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 3
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 2
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796139451924
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796139451946
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796139452056
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796139452143
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796139457892
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796139458263
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796139460075
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796139460076
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796139460110
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796139460110
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796139460115
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796139460115
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796139460137
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796139460139
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796139460139
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796139460139
+      }
+    ]
+  },
+  {
+    "timestamp": 1796140032020,
+    "reload_number": 3,
+    "total_ms": 13,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 13
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796140032008
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796140032020
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796140032020
+      }
+    ]
+  },
+  {
+    "timestamp": 1796141475506,
+    "reload_number": 1,
+    "total_ms": 30,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 30
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796141475477
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796141475481
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796141475500
+      }
+    ]
+  },
+  {
+    "timestamp": 1796141485720,
+    "reload_number": 2,
+    "total_ms": 7466,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 55
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 8
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 57
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 1577
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 1133
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 43
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 661
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 755
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 20
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 1
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 8
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 4
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 49
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 28
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 174
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 96
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 17
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 281
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 40
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 11
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 336
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 48
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1907
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 6
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 21
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 2
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 3
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 3
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796141478254
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796141478270
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796141478318
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796141478376
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796141483402
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796141483786
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796141485662
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796141485663
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796141485693
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796141485694
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796141485699
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796141485699
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796141485717
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796141485720
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796141485720
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796141485720
+      }
+    ]
+  },
+  {
+    "timestamp": 1796141618902,
+    "reload_number": 3,
+    "total_ms": 15,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 15
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796141618887
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796141618902
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796141618902
+      }
+    ]
+  },
+  {
+    "timestamp": 1796142474085,
+    "reload_number": 1,
+    "total_ms": 97,
+    "cache_hit": false,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 97
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796142473988
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796142473993
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796142474077
+      }
+    ]
+  },
+  {
+    "timestamp": 1796142482530,
+    "reload_number": 2,
+    "total_ms": 5689,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from emi",
+        "duration_ms": 62
+      },
+      {
+        "name": "Initializing plugin from curios",
+        "duration_ms": 7
+      },
+      {
+        "name": "Initializing plugin from modularui",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_wiki",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from morered",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from farmersdelight",
+        "duration_ms": 1
+      },
+      {
+        "name": "Initializing plugin from ftblibrary",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from kubejs",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from copycats",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from gtceu",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from phoenix_chronicles",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from ae2",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from constructionwand",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from fluidlogistics",
+        "duration_ms": 0
+      },
+      {
+        "name": "Initializing plugin from jemi",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 1
+      },
+      {
+        "name": "Processing tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 64
+      },
+      {
+        "name": "Constructing index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from emi",
+        "duration_ms": 170
+      },
+      {
+        "name": "Loading plugin from curios",
+        "duration_ms": 978
+      },
+      {
+        "name": "Loading plugin from modularui",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_wiki",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading plugin from morered",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from sophisticatedcore",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from sophisticatedbackpacks",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from farmersdelight",
+        "duration_ms": 41
+      },
+      {
+        "name": "Loading plugin from ftblibrary",
+        "duration_ms": 525
+      },
+      {
+        "name": "Loading plugin from computercraft",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from reliable_recipes",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from kubejs",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from copycats",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading plugin from craftingstation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading plugin from gtceu",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading plugin from phoenix_chronicles",
+        "duration_ms": 543
+      },
+      {
+        "name": "Loading plugin from ae2",
+        "duration_ms": 4
+      },
+      {
+        "name": "Loading plugin from constructionwand",
+        "duration_ms": 21
+      },
+      {
+        "name": "Loading plugin from fluidlogistics",
+        "duration_ms": 12
+      },
+      {
+        "name": "Loading plugin from jemi",
+        "duration_ms": 1
+      },
+      {
+        "name": "Waiting for JEI to finish...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading information from JEI...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Processing JEI stacks...",
+        "duration_ms": 3
+      },
+      {
+        "name": "Processing JEI subtypes...",
+        "duration_ms": 0
+      },
+      {
+        "name": "Processing JEI recipes...",
+        "duration_ms": 7
+      },
+      {
+        "name": "Loading JEI data for Crafting",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Anvil",
+        "duration_ms": 43
+      },
+      {
+        "name": "Loading JEI data for Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Brewing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Campfire Cooking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Composting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fuel",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Grindstone",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smelting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Smithing Table",
+        "duration_ms": 27
+      },
+      {
+        "name": "Loading JEI data for Smoking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Stonecutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Block Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Fluid Tags",
+        "duration_ms": 166
+      },
+      {
+        "name": "Loading JEI data for Item Tags",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Etrionic Blast Furnace",
+        "duration_ms": 99
+      },
+      {
+        "name": "Loading JEI data for Compressor",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Cryo Freezer",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Nasa Workbench",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Oxygen Loader",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Fuel Refinery",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Chiseling",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Automated Brewing",
+        "duration_ms": 9
+      },
+      {
+        "name": "Loading JEI data for Automated Packing",
+        "duration_ms": 19
+      },
+      {
+        "name": "Loading JEI data for Automated Shaped Crafting",
+        "duration_ms": 8
+      },
+      {
+        "name": "Loading JEI data for Automated Shapeless Crafting",
+        "duration_ms": 357
+      },
+      {
+        "name": "Loading JEI data for Block Cutting",
+        "duration_ms": 25
+      },
+      {
+        "name": "Loading JEI data for Crushing",
+        "duration_ms": 58
+      },
+      {
+        "name": "Loading JEI data for Deploying",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Item Draining",
+        "duration_ms": 18
+      },
+      {
+        "name": "Loading JEI data for Bulk Blasting",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Bulk Haunting",
+        "duration_ms": 6
+      },
+      {
+        "name": "Loading JEI data for Bulk Smoking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Bulk Washing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Manual Item Application",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Mechanical Crafting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Milling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mixing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Mysterious Conversion",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sandpaper Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Sawing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Recipe Sequence",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Filling by Spout",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Charging",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Liquid Burning",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Rolling",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Basin Processing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Bulk Fermenting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compression Molding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Hammering",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Wire Cutting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Crusher",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Enchanter",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Disenchantment Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Culinary Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Furnace Generator",
+        "duration_ms": 2
+      },
+      {
+        "name": "Loading JEI data for Survivalist Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Heated Redstone Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Slimy Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magmatic Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Overclocked Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Potions Generator",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Death Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Ender Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Explosive Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Frosty Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Halitosis Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Nether Star Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pink Generator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for QED",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Resonator",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Custom Compacting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Machine Tags",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Information",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Circuit Assembly",
+        "duration_ms": 3
+      },
+      {
+        "name": "Loading JEI data for Circuit Designing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Magnetizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Compressing",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Sapping",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Centrifugation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vibrating Leaves",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Polishing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Pressurizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Unpacking",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Vacuumizing",
+        "duration_ms": 5
+      },
+      {
+        "name": "Loading JEI data for Vibrating",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Advanced Distillation",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Casting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Chemical Vat",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Coking",
+        "duration_ms": 1
+      },
+      {
+        "name": "Loading JEI data for Air Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Industrial Blasting",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Polarizing",
+        "duration_ms": 0
+      },
+      {
+        "name": "Loading JEI data for Winding",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Baking index",
+        "duration_ms": 0
+      },
+      {
+        "name": "Registering late recipes",
+        "duration_ms": 508
+      },
+      {
+        "name": "Baking recipes",
+        "duration_ms": 56
+      },
+      {
+        "name": "Baking search",
+        "duration_ms": 1753
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 4
+      },
+      {
+        "name": "Finishing up",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 25
+      }
+    ],
+    "phases": [
+      {
+        "name": "searchWidget.update",
+        "duration_ms": 3
+      },
+      {
+        "name": "getCraftables",
+        "duration_ms": 0
+      },
+      {
+        "name": "recalculate",
+        "duration_ms": 3
+      },
+      {
+        "name": "forceRecalculate",
+        "duration_ms": 3
+      },
+      {
+        "name": "reloadLog.bake",
+        "duration_ms": 0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796142476841
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796142476864
+      },
+      {
+        "name": "tags_reload",
+        "timestamp_ms": 1796142476912
+      },
+      {
+        "name": "stacklist_reload",
+        "timestamp_ms": 1796142476977
+      },
+      {
+        "name": "stacklist_bake",
+        "timestamp_ms": 1796142480184
+      },
+      {
+        "name": "recipes_bake",
+        "timestamp_ms": 1796142480748
+      },
+      {
+        "name": "bom_reload",
+        "timestamp_ms": 1796142482462
+      },
+      {
+        "name": "persistent_data_load",
+        "timestamp_ms": 1796142482463
+      },
+      {
+        "name": "step_Baking_search",
+        "timestamp_ms": 1796142482501
+      },
+      {
+        "name": "search_bake",
+        "timestamp_ms": 1796142482501
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796142482505
+      },
+      {
+        "name": "step_Finishing_up",
+        "timestamp_ms": 1796142482505
+      },
+      {
+        "name": "after_search_update",
+        "timestamp_ms": 1796142482527
+      },
+      {
+        "name": "after_force_recalculate",
+        "timestamp_ms": 1796142482530
+      },
+      {
+        "name": "after_reload_log_bake",
+        "timestamp_ms": 1796142482530
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796142482530
+      }
+    ]
+  },
+  {
+    "timestamp": 1796142484801,
+    "reload_number": 3,
+    "total_ms": 11,
+    "cache_hit": true,
+    "steps": [
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "Clearing data",
+        "duration_ms": 0
+      },
+      {
+        "name": "complete",
+        "duration_ms": 11
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "clear_recipes",
+        "timestamp_ms": 1796142484790
+      },
+      {
+        "name": "clear_stacklist",
+        "timestamp_ms": 1796142484801
+      },
+      {
+        "name": "run_return",
+        "timestamp_ms": 1796142484801
+      }
+    ]
+  }
+]

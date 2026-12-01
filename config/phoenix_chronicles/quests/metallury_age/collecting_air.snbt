@@ -1,0 +1,35 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "air created at June 17 2005 btw(!), you need air intake for collecting air (no shi sherlock) however it does'nt have autoput so you need pump and only single SU input so you dont need place 4 for 2x2 and 9 for 3x3 sizes",
+  "id": "collecting_air",
+  "node_size": "LARGE",
+  "parent": "cast_iron",
+  "positionX": 720,
+  "positionY": -104,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "cast_iron",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Air Intake"',
+      "item_id": "tfmg:air_intake",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_11aa7a7edd9a46f091d0ac6c556530c2",
+      "type": "item_check"
+    }
+  ],
+  "title": "collecting air",
+  "visibility": "NORMAL"
+}

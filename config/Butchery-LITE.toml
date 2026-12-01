@@ -1,0 +1,47 @@
+[General]
+	#Give the butchers guide on first join.
+	"First Join Book" = true
+	#Enable to have carcasses drop with ONLY cleavers. Disable to have carcasses drop no matter what kills the mob.
+	"Only Cleavers Drop Carcasses" = true
+	#Instantly bleed carcasses.
+	"Instant Bleeding" = false
+	#Enable organ drops
+	Organs = true
+	#Enable hints
+	"Hint Overlays" = true
+	#Enable looting when butchering carcasses
+	"Looting Enchantment" = true
+	#Enable blood puddles dropping when no blood grate is below a carcass.
+	"Blood Puddle" = true
+	#Enable blood spread
+	"Blood Spread" = true
+
+[Mobs]
+	#Enable Chicken Carcasses
+	"Chicken Carcass" = true
+	#Enable Cod Carcasses
+	Cod = true
+	#Enable Cow Carcasses
+	"Cow Carcass" = true
+	#Enable Goat Carcasses
+	"Goat Carcass" = true
+	#Enable Hoglin Carcasses
+	Hoglin = true
+	#Enable Pig Carcasses
+	"Pig Carcass" = true
+	#Enable Rabbit Carcass
+	Rabbit = true
+	#Enable Sheep Carcasses
+	"Sheep Carcass" = true
+	#Enable Salmon Carcasses
+	Salmon = true
+
+["Farmers Delight Compatibility"]
+	#Enable Farmers Delight Compatibility
+	"Farmers Delight" = false
+
+["Vampirism Compatibility"]
+	#Replaces heart drops with vampirisms hearts
+	"Vampirism Heart" = false
+	#Replaces eye drops with vampirisms eyes
+	"Vampires Delight Eye" = false

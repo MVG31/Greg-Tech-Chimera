@@ -1,0 +1,72 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "Distant relatives of wooden tools and Greg Tech tools for crafting!",
+  "icon_item": "gtceu:copper_pickaxe",
+  "id": "copper_tools",
+  "node_size": "LARGE",
+  "parent": "first_ingot",
+  "positionX": 856,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_ingot",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_filter_item_9d0ce133de074253a63bce8f2fe151f9"}',
+      "filter": {
+        "filter_type": "any_of",
+        "filters": [
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_pickaxe"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_shovel"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_axe"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_hammer"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_sword"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_hoe"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_knife"
+          },
+          {
+            "filter_type": "exact",
+            "item": "gtceu:copper_saw"
+          }
+        ]
+      },
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_filter_item_9d0ce133de074253a63bce8f2fe151f9",
+      "type": "filter_item"
+    }
+  ],
+  "title": "Copper Tools",
+  "visibility": "NORMAL"
+}

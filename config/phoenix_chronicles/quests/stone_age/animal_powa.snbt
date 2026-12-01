@@ -1,0 +1,54 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "you can make animal crank and millstone for macerating stuff like crushing ores gives 2 times more yield (its doesn't need to be only a horse it can be other animals like cows donkeys etc.) etc)",
+  "id": "animal_powa",
+  "node_size": "LARGE",
+  "parent": "copper_tools",
+  "positionX": 856,
+  "positionY": -120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "copper_tools",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "minecraft:horse_spawn_egg",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Horse Crank"',
+      "item_id": "createhorsepower:horse_crank",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_9a6eb71892224752a61671ed1489adbc",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Millstone"',
+      "item_id": "create:millstone",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_86c10acf59dc47448f1fd622778e7ef7",
+      "type": "item_check"
+    }
+  ],
+  "title": "animal powa!",
+  "visibility": "NORMAL"
+}

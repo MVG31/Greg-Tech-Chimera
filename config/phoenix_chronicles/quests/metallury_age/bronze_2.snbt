@@ -1,0 +1,32 @@
+{
+  "chapter": "METALLURY_AGE",
+  "chapter_prereqs": [
+    "STONE_AGE"
+  ],
+  "description": "A new age begins",
+  "icon_item": "gtceu:bronze_ingot",
+  "id": "bronze_2",
+  "node_size": "HUGE",
+  "parent": "none",
+  "positionX": 0,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_a971c275a6004727bafb15a6e6c38ae4"}',
+      "item_id": "gtceu:bronze_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_a971c275a6004727bafb15a6e6c38ae4",
+      "type": "item_check"
+    }
+  ],
+  "title": "Bronze",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,13 @@
+{
+  "showDevInfoByDefault": true,
+  "showFlagDisabledChapters": true,
+  "showFlagDisabledQuests": true,
+  "generateMdSidecarFiles": false,
+  "devModeDisabled": false,
+  "lastChapter": "LV_AGE",
+  "questbookName": "Quest Book",
+  "questbookIcon": "phoenix_chronicles:chronicle_book",
+  "taskInspectorW": -1,
+  "taskRewardW": -1,
+  "alwaysProfilerEnabled": false
+}

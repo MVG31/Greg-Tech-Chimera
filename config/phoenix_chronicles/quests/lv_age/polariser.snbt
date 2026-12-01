@@ -1,0 +1,36 @@
+{
+  "chapter": "LV_AGE",
+  "description": "a machine its cheap, does'nt needs machine parts and circuits and makes your rod (not the youtuber) magnetic",
+  "icon_item": "gtceu:lv_polarizer",
+  "id": "polariser",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": -152,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Polarizer §r"',
+      "item_id": "gtceu:lv_polarizer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_ea1ff94a4dfd4c3a9ca9efeac7a99322",
+      "type": "item_check"
+    }
+  ],
+  "title": "polariser",
+  "visibility": "NORMAL"
+}

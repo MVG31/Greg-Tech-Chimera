@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "stir stir stir",
+  "icon_item": "create:whisk",
+  "id": "whisk",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 500,
+  "positionY": -120,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "wrought_iron",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '{"translate":"phoenix_chronicles.task.task_item_check_95111023caab4e4bb9209be099faa078"}',
+      "item_id": "create:whisk",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_95111023caab4e4bb9209be099faa078",
+      "type": "item_check"
+    }
+  ],
+  "title": "Whisk",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "LV_AGE",
+  "description": "germanium is first element used as transistor with diode and it became the first step that created a revolution in technology however you will need 9N Germanium so it can be used in tech parts",
+  "icon_item": "gtceu:germanium_n9_ingot",
+  "id": "germanium",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 184,
+  "positionY": 696,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "electric_ore_process_blast_furnace_aka_eopbf",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Germanium N9 Ingot"',
+      "item_id": "gtceu:germanium_n9_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_71718c0e63a4474eba80cd7df1b528db",
+      "type": "item_check"
+    }
+  ],
+  "title": "germanium",
+  "visibility": "NORMAL"
+}

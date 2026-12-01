@@ -1,0 +1,31 @@
+{
+  "chapter": "LV_AGE",
+  "description": "Explaining power in GregTech basiclly: GregTech uses EU (Energy Units) instead of FE/RF, splitting power into Voltage (tier strength in EU/t, such as LV = 32, MV = 128, HV = 512, EV = 2048) and Amperage (A) (how many energy packets move per tick) where total power is Voltage × Amps (EU/t) machines pull only the amps they need rather than having amps forced into them, but sending higher voltage than a machine's tier rating can make it explode and pulling more amps than a cable's rating allows can burn in",
+  "icon_item": "gtceu:high_voltage_hazard_sign_block",
+  "id": "4lv_age_and_power_generation4",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 64,
+  "positionY": 96,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "tasks": [
+    {
+      "description": '"I read it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_32de0ab69b124643b491dfeda99dfc34",
+      "type": "checkmark"
+    }
+  ],
+  "title": "§4LV Age and power generation§4",
+  "visibility": "NORMAL"
+}

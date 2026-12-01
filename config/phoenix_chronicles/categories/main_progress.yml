@@ -1,0 +1,5 @@
+id: main_progress
+display_name: "Main Progress"
+chapters:
+  - STONE_AGE
+  - METALLURY_AGE

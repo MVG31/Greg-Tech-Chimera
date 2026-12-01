@@ -1,0 +1,40 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "wow such a long name, you need this for LV and future parts also create logistic",
+  "id": "printed_casein_plasitc_circuit_board",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1256,
+  "positionY": -400,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "nitric_acid",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "casein_circuit_board",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Casein Printed Circuit Board"',
+      "item_id": "kubejs:casein_printed_circuit_board",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_abef35d601ea46dd819b773de4eeb697",
+      "type": "item_check"
+    }
+  ],
+  "title": "printed casein plasitc circuit board",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "millstone but better and its have more recipes and better ore yield than millstone",
+  "icon_item": "gtceu:hp_steam_macerator",
+  "id": "macerator",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1384,
+  "positionY": 72,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_machinery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Macerator"',
+      "item_id": "gtceu:hp_steam_macerator",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_31c1e874c6f543b3a2fe3f10fe50d5ac",
+      "type": "item_check"
+    }
+  ],
+  "title": "macerator",
+  "visibility": "NORMAL"
+}

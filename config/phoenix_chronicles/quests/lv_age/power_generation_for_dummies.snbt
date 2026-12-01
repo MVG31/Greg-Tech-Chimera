@@ -1,0 +1,27 @@
+{
+  "chapter": "LV_AGE",
+  "chapter_prereqs": [
+    "METALLURY_AGE"
+  ],
+  "description": 'Power generation for EU you will have 3 option, combustion, gas and steam, steam is the basic and easiest one you making steam in start but you will need high scale and large/huge pipes for not having bottleneck, gas is mostly have options starts in MV but we have fuel called BFGF aka "Blast Furnace Gas Fuel" you can make this fuel in vats with cheap price it will make 128 eu power, combustion is cheaper in this pack you dont need ton of materials and its close the other\'s as price you can make biodiesel',
+  "icon_item": "gtceu:lv_steam_turbine",
+  "id": "power_generation_for_dummies",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 112,
+  "positionY": 160,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "HEXAGON",
+  "tasks": [
+    {
+      "description": '"I made it"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_6d1c895eb7534426923780096e65f3f6",
+      "type": "checkmark"
+    }
+  ],
+  "title": "§6Power generation for dummies",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_AGE",
+  "description": "turning stuff so fast",
+  "icon_item": "gtceu:lv_centrifuge",
+  "id": "centrifuge",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 272,
+  "positionY": 264,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_generation_for_dummies",
+      "link": 1b,
+      "required": 1b
+    },
+    {
+      "id": "lv_parts",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect Basic Centrifuge §r"',
+      "item_id": "gtceu:lv_centrifuge",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_4063f419308540e4adfdc52d3d7ab8c9",
+      "type": "item_check"
+    }
+  ],
+  "title": "centrifuge",
+  "visibility": "NORMAL"
+}

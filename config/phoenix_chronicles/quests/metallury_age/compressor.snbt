@@ -1,0 +1,36 @@
+{
+  "chapter": "METALLURY_AGE",
+  "description": "its allows you to make GT blocks and other stuff for crafting like medium size circuit board etc",
+  "icon_item": "gtceu:hp_steam_compressor",
+  "id": "compressor",
+  "node_size": "LARGE",
+  "parent": "none",
+  "positionX": 1384,
+  "positionY": -48,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_machinery",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Collect High Pressure Steam Compressor"',
+      "item_id": "gtceu:hp_steam_compressor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:task_item_check_ed98bbc2efc2464caa408604c1895830",
+      "type": "item_check"
+    }
+  ],
+  "title": "compressor",
+  "visibility": "NORMAL"
+}

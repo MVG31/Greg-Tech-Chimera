@@ -1,0 +1,33 @@
+{
+  "chapter": "STONE_AGE",
+  "description": "In GT:C, we chose to use the mod created by phoenixvine instead of the ftb quest; i'm sure you'll love this mod.",
+  "icon_item": "create:schematic_and_quill",
+  "id": "a_new_quest_book",
+  "node_size": "HUGE",
+  "parent": "none",
+  "positionX": -250,
+  "positionY": 0,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ah_shit_here_we_go_again",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "subtitle": "The Goat",
+  "tasks": [
+    {
+      "body": "",
+      "description": '{"translate":"phoenix_chronicles.task.task_info_07d0cd2ed75446cbb6f3cba1cbe37864"}',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_07d0cd2ed75446cbb6f3cba1cbe37864",
+      "type": "info"
+    }
+  ],
+  "title": "About Quest Book",
+  "visibility": "NORMAL"
+}
